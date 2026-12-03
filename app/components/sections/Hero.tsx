@@ -23,12 +23,13 @@ export function Hero() {
           aria-hidden
         />
 
-        {/* Mobile — arte completa (já traz o logo) */}
-        <div className="relative w-full lg:hidden">
+        {/* Mobile — arte completa (já traz o logo); altura limitada à tela
+            para que título, texto e botão caibam sem scroll */}
+        <div className="relative h-[max(15rem,calc(100svh_-_18rem))] max-h-[125vw] w-full lg:hidden">
           <img
             src="/heroMobile.webp"
             alt="Natal de Semijoias Xingyu"
-            className="block aspect-[1122/1402] w-full object-cover object-top"
+            className="block h-full w-full object-cover object-[center_30%]"
             fetchPriority="high"
           />
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[28%] bg-gradient-to-t from-pine via-pine/70 to-transparent" />
@@ -43,7 +44,7 @@ export function Hero() {
               className="logo-fade -ml-3 mb-6 hidden h-28 w-auto lg:block 2xl:h-32"
             />
 
-            <h1 className="font-helvetica text-[1.6rem] text-balance font-medium uppercase leading-[1.18] tracking-tight text-cream [text-shadow:0_2px_18px_rgba(0,0,0,0.45)] sm:text-[2.2rem] lg:text-[1.8rem] lg:leading-[1.2] 2xl:text-[2.2rem]">
+            <h1 className="font-helvetica text-[1.6rem] max-[374px]:text-[1.4rem] text-balance font-medium uppercase leading-[1.18] tracking-tight text-cream [text-shadow:0_2px_18px_rgba(0,0,0,0.45)] sm:text-[2.2rem] lg:text-[1.8rem] lg:leading-[1.2] 2xl:text-[2.2rem]">
               Natal de Semijoias Xingyu:
               <br />
               <span className="text-gold-light">
@@ -51,7 +52,7 @@ export function Hero() {
               </span>
             </h1>
 
-            <p className="mt-6 text-[0.95rem] font-normal leading-[1.7] text-cream/85 [text-shadow:0_1px_12px_rgba(0,0,0,0.35)] sm:text-base lg:mt-7 lg:text-[1.05rem] 2xl:text-[1.1rem]">
+            <p className="mt-4 text-[0.95rem] font-normal leading-[1.7] text-cream/85 [text-shadow:0_1px_12px_rgba(0,0,0,0.35)] sm:mt-6 sm:text-base lg:mt-7 lg:text-[1.05rem] 2xl:text-[1.1rem]">
               Compre semijoias direto da nossa fábrica na China e monte seu
               estoque de 2027 com preço de fábrica + 48% de desconto na Coleção
               Nova Era.
@@ -62,7 +63,7 @@ export function Hero() {
               lives
             </p>
 
-            <div className="order-1 mt-7 lg:order-none lg:mt-9">
+            <div className="order-1 mt-5 sm:mt-7 lg:order-none lg:mt-9">
               <EventButton className="px-7 py-3.5 text-[11px] sm:px-9 sm:text-xs lg:px-11 lg:py-[1.1rem] lg:text-[13px]">
                 Entrar agora no grupo VIP
               </EventButton>
