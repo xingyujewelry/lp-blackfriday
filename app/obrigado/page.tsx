@@ -61,12 +61,12 @@ export default function ObrigadoPage() {
     <main className="relative flex min-h-dvh flex-col items-center justify-center overflow-hidden bg-background px-6 text-center">
       <div
         className="pointer-events-none absolute inset-0 hidden bg-cover bg-top bg-no-repeat blur-[6px] lg:block"
-        style={{ backgroundImage: "url('/heroDesktop.png')" }}
+        style={{ backgroundImage: "url('/heroDesktop.webp')" }}
         aria-hidden
       />
       <div
         className="pointer-events-none absolute inset-0 bg-cover bg-top bg-no-repeat blur-[6px] lg:hidden"
-        style={{ backgroundImage: "url('/heroMobile.png')" }}
+        style={{ backgroundImage: "url('/heroMobile.webp')" }}
         aria-hidden
       />
       <div className="pointer-events-none absolute inset-0 bg-pine/75 lg:bg-pine/70" />

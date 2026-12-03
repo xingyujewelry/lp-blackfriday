@@ -11,7 +11,7 @@ export function Hero() {
         {/* Desktop — arte como fundo; lado esquerdo livre para o texto */}
         <div
           className="pointer-events-none absolute inset-0 hidden bg-cover bg-[center_top] bg-no-repeat lg:block"
-          style={{ backgroundImage: "url('/heroDesktop.png')" }}
+          style={{ backgroundImage: "url('/heroDesktop.webp')" }}
           aria-hidden
         />
         <div
@@ -26,7 +26,7 @@ export function Hero() {
         {/* Mobile — arte completa (já traz o logo) */}
         <div className="relative w-full lg:hidden">
           <img
-            src="/heroMobile.png"
+            src="/heroMobile.webp"
             alt="Natal de Semijoias Xingyu"
             className="block aspect-[1122/1402] w-full object-cover object-top"
             fetchPriority="high"
@@ -57,17 +57,17 @@ export function Hero() {
               Nova Era.
             </p>
 
-            <p className="mt-6 lg:mt-8 border border-gold/50 bg-red-deep/40 px-5 py-3 lg:px-6 lg:py-4 font-helvetica text-[0.78rem] font-medium uppercase leading-snug tracking-[0.08em] text-gold-light sm:text-sm lg:text-[0.9rem]">
+            <p className="order-2 mt-6 lg:order-none lg:mt-8 border-[0.5px] border-gold/25 bg-red-deep/40 px-5 py-3 lg:px-6 lg:py-4 font-helvetica text-[0.78rem] font-medium uppercase leading-snug tracking-[0.08em] text-gold-light sm:text-sm lg:text-[0.9rem]">
               Coleção Nova Era com 48% de desconto! O cupom é liberado só nas
               lives
             </p>
 
-            <div className="mt-7 lg:mt-9">
+            <div className="order-1 mt-7 lg:order-none lg:mt-9">
               <EventButton className="px-7 py-3.5 text-[11px] sm:px-9 sm:text-xs lg:px-11 lg:py-[1.1rem] lg:text-[13px]">
                 Entrar agora no grupo VIP
               </EventButton>
             </div>
-            <p className="mt-5 max-w-lg text-[13px] font-normal leading-relaxed text-cream/75 [text-shadow:0_1px_10px_rgba(0,0,0,0.35)] lg:mt-6 lg:text-[0.9rem]">
+            <p className="order-3 mt-5 max-w-lg lg:order-none text-[13px] font-normal leading-relaxed text-cream/75 [text-shadow:0_1px_10px_rgba(0,0,0,0.35)] lg:mt-6 lg:text-[0.9rem]">
               É gratuito. Entre no grupo VIP do WhatsApp para receber o aviso
               de cada live, saber quando a Coleção Nova Era for liberada e
               pegar o cupom de 48% na hora certa.
