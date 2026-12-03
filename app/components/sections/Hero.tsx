@@ -1,9 +1,19 @@
+import type { CSSProperties } from "react";
 import { ExclusiveMarquee } from "../ExclusiveMarquee";
 import { EventButton } from "../ui";
 
 export function Hero() {
   return (
-    <section className="relative flex flex-col overflow-hidden bg-pine lg:h-dvh lg:min-h-[680px]">
+    <section
+      className="relative flex flex-col overflow-hidden bg-pine lg:h-dvh lg:min-h-[680px]"
+      style={
+        {
+          // Altura da arte no mobile: tela − (faixa + título + texto + botão ≈ 23rem + ~2.5rem p/ barra flutuante do Safari iOS 26),
+          // compensando os 25% em que o texto sobrepõe a arte. Nunca passa do tamanho natural.
+          "--hero-h": "min(125vw, max(13rem, calc((100svh - 25.5rem) / 0.75)))",
+        } as CSSProperties
+      }
+    >
       {/* Sessão 1 — faixa exclusiva */}
       <ExclusiveMarquee />
 
@@ -23,20 +33,23 @@ export function Hero() {
           aria-hidden
         />
 
-        {/* Mobile — arte completa (já traz o logo); altura limitada à tela
-            para que título, texto e botão caibam sem scroll */}
-        <div className="relative h-[max(15rem,calc(100svh_-_18rem))] max-h-[125vw] w-full lg:hidden">
-          <img
-            src="/heroMobile.webp"
-            alt="Natal de Semijoias Xingyu"
-            className="block h-full w-full object-cover object-[center_30%]"
-            fetchPriority="high"
-          />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[28%] bg-gradient-to-t from-pine via-pine/70 to-transparent" />
+        {/* Mobile — arte completa (logo + modelo). A arte encolhe por inteiro
+            (sem recortar) para que título, texto e botão caibam na 1ª dobra.
+            O texto sobe só sobre os 25% de baixo da arte (abaixo do queixo). */}
+        <div className="relative flex h-[var(--hero-h)] w-full justify-center lg:hidden">
+          <div className="relative h-full aspect-[1122/1402] [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
+            <img
+              src="/heroMobile.webp"
+              alt="Natal de Semijoias Xingyu"
+              className="block h-full w-full object-cover"
+              fetchPriority="high"
+            />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[30%] bg-gradient-to-t from-pine via-pine/80 to-transparent" />
+          </div>
         </div>
 
         {/* Sessão 2 */}
-        <div className="relative z-10 mx-auto -mt-20 flex w-full max-w-7xl flex-1 flex-col px-6 pb-16 sm:-mt-28 sm:pb-20 lg:mx-0 lg:mt-0 lg:max-w-none lg:justify-center lg:py-10 lg:pl-[16vw] lg:pr-0">
+        <div className="relative z-10 mx-auto mt-[calc(var(--hero-h)*-0.25)] flex w-full max-w-7xl flex-1 flex-col px-6 pb-16 sm:pb-20 lg:mx-0 lg:mt-0 lg:max-w-none lg:justify-center lg:py-10 lg:pl-[16vw] lg:pr-0">
           <div className="mx-auto flex max-w-xl flex-col items-center text-center lg:mx-0 lg:max-w-[28rem] 2xl:max-w-[32rem] lg:items-start lg:text-left">
             <img
               src="/logo-natal.webp"
