@@ -60,24 +60,24 @@ export default function ObrigadoPage() {
   return (
     <main className="relative flex min-h-dvh flex-col items-center justify-center overflow-hidden bg-background px-6 text-center">
       <div
-        className="pointer-events-none absolute inset-0 hidden bg-cover bg-top bg-no-repeat lg:block"
-        style={{ backgroundImage: "url('/CAP-DESK.png')" }}
+        className="pointer-events-none absolute inset-0 hidden bg-cover bg-top bg-no-repeat blur-[6px] lg:block"
+        style={{ backgroundImage: "url('/heroDesktop.png')" }}
         aria-hidden
       />
       <div
-        className="pointer-events-none absolute inset-0 bg-cover bg-top bg-no-repeat lg:hidden"
-        style={{ backgroundImage: "url('/CAP-MOBI2.png')" }}
+        className="pointer-events-none absolute inset-0 bg-cover bg-top bg-no-repeat blur-[6px] lg:hidden"
+        style={{ backgroundImage: "url('/heroMobile.png')" }}
         aria-hidden
       />
-      <div className="pointer-events-none absolute inset-0 bg-[#0D0D0D]/55 lg:bg-[#0D0D0D]/45" />
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0D0D0D]/70 via-[#0D0D0D]/40 to-[#0D0D0D]/80" />
+      <div className="pointer-events-none absolute inset-0 bg-pine/75 lg:bg-pine/70" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-pine/80 via-pine/50 to-pine/90" />
       <div className="bg-grain pointer-events-none absolute inset-0 opacity-40" />
 
       <div className="relative z-10 flex max-w-md flex-col items-center gap-6">
         <img
-          src="/LogoOP.png"
-          alt="Operação 2027"
-          className="h-20 w-auto sm:h-24"
+          src="/logo-natal.webp"
+          alt="Natal de Semijoias Xingyu"
+          className="logo-fade h-36 w-auto sm:h-44"
         />
 
         <div className="ornament-line ornament-line--dark" aria-hidden>

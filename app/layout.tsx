@@ -21,9 +21,9 @@ const body = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  title: "Operação 2027 — Coleção Áurea direto da fábrica Xingyu na China",
+  title: "Natal de Semijoias Xingyu — Coleção Nova Era com 48% de desconto",
   description:
-    "Prepare seu estoque de semijoias para vender mais em 2027. Conheça a Coleção Áurea direto da fábrica Xingyu na China, com preços de atacado e 45% de desconto.",
+    "Compre semijoias direto da fábrica na China e monte seu estoque de 2027 com preço de fábrica + 48% de desconto na Coleção Nova Era.",
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     shortcut: "/favicon.svg",

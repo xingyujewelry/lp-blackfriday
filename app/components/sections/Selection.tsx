@@ -6,20 +6,19 @@ import { Reveal } from "../Reveal";
 import { SectionHeading } from "../ui";
 
 const carouselImages: { src: string; alt: string }[] = [
-  { src: "/aurea-1.webp", alt: "Pulseira Trevo Emerald EBG0207" },
-  { src: "/aurea-4.webp", alt: "Pulseira Prisma EBG0213" },
-  { src: "/aurea-6.webp", alt: "Trio de brincos Lavander DCG2231" },
-  { src: "/aurea-8.webp", alt: "Trio de brincos Fancy DCG2228" },
-  { src: "/aurea-2.webp", alt: "Pulseira Trevo Emerald EBG0207" },
-  { src: "/aurea-5.webp", alt: "Pulseira Prisma EBG0213" },
-  { src: "/aurea-7.webp", alt: "Trio de brincos Lavander DCG2231" },
-  { src: "/aurea-3.webp", alt: "Pulseira Trevo Emerald EBG0207" },
+  { src: "/nova-era/01-piercing.png", alt: "Piercing Fake Colors Premium DCG2052" },
+  { src: "/nova-era/02-anel-flower.png", alt: "Anel Ajustável Flower Cut DCG2055" },
+  { src: "/nova-era/03-argola-eternity.png", alt: "Brinco Argola Estilo Eternity DCG2017" },
+  { src: "/nova-era/05-pulseira-riviera.jpg", alt: "Pulseira Riviera Flowers Colors DCG0827" },
+  { src: "/nova-era/06-pulseira-baiano.jpg", alt: "Pulseira Cordão Baiano DCG1030" },
+  { src: "/nova-era/07-anel-bubble.png", alt: "Anel Elo Bubble DCG2011" },
+  { src: "/nova-era/08-brinco-coracao.png", alt: "Brinco Coração Esmeralda Cravejado DCG2035" },
 ];
 
 function SelectionCard({ src, alt }: { src: string; alt: string }) {
   return (
     <figure className="group relative overflow-hidden">
-      <div className="relative aspect-square overflow-hidden bg-white">
+      <div className="relative aspect-square overflow-hidden bg-white ring-1 ring-gold/30">
         <img
           src={src}
           alt={alt}
@@ -55,8 +54,8 @@ export function Selection() {
       <div className="relative mx-auto max-w-6xl px-6">
         <Reveal>
           <SectionHeading
-            tag="Coleção Áurea"
-            title="Conheça a nova Coleção Áurea: mais variedade para seu estoque"
+            tag="Coleção Nova Era"
+            title="Conheça algumas das semijoias da Coleção Nova Era"
           />
         </Reveal>
       </div>

@@ -60,12 +60,12 @@ describe("click-store", () => {
     expect(switched.url).toBe(WHATSAPP_GROUPS[1].url);
   });
 
-  it("permanece no grupo 4 após 945 cliques", async () => {
-    await resetClickStore(945, tempFile);
+  it("permanece no grupo 6 após 1466 cliques", async () => {
+    await resetClickStore(1466, tempFile);
     const next = await incrementClickAndGetWhatsApp(tempFile);
-    expect(next.count).toBe(946);
-    expect(next.group).toBe(4);
-    expect(next.url).toBe(WHATSAPP_GROUPS[3].url);
+    expect(next.count).toBe(1467);
+    expect(next.group).toBe(6);
+    expect(next.url).toBe(WHATSAPP_GROUPS[5].url);
   });
 
   it("trata JSON inválido como contador zerado", async () => {

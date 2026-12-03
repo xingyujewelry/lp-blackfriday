@@ -1,36 +1,43 @@
 @import "tailwindcss";
 
 :root {
-  /* Paleta Operação 2027 */
-  --accent: #f45d26;
-  --olive: #242416;
-  --light: #e4e4e4;
-  --ink: #0d0d0d;
+  /* Paleta Natal de Semijoias — extraída da arte do hero */
+  --pine: #0a1a0e; /* verde-pinheiro escuro (fundo da arte) */
+  --evergreen: #123020; /* verde do selo do logo */
+  --red: #c4161c; /* vermelho do laço / "Natal" */
+  --red-deep: #7a0c10; /* vermelho fechado da fita */
+  --gold: #d9a74a; /* dourado dos ornamentos */
+  --gold-light: #f0cf8c; /* brilho dourado */
+  --cream: #f6ead2; /* creme de "Semijoias" */
 
-  --brand-eggplant: #242416;
-  --brand-rust: #f45d26;
-  --brand-copper: #e4e4e4;
-  --brand-rose: #e4e4e4;
-  --brand-black: #0d0d0d;
+  --accent: var(--gold);
+  --olive: var(--evergreen);
+  --light: var(--cream);
+  --ink: var(--pine);
 
-  --background: #0d0d0d;
-  --surface: #242416;
-  --surface-2: #2d2d1c;
-  --foreground: #e4e4e4;
-  --muted: #a9a99f;
+  --brand-eggplant: var(--evergreen);
+  --brand-rust: var(--red);
+  --brand-copper: var(--gold);
+  --brand-rose: var(--cream);
+  --brand-black: var(--pine);
+
+  --background: var(--pine);
+  --surface: var(--evergreen);
+  --surface-2: #17392a;
+  --foreground: var(--cream);
+  --muted: #c9bc9f;
 
   /* Brand accent mapped to green-* for compatibility */
-  --green-50: #e4e4e4;
-  --green-100: #e4e4e4;
-  --green-200: #a9a99f;
-  --green-300: #6b6b5c;
-  --green-400: #f45d26;
-  --green-500: #242416;
-  --green-600: #0d0d0d;
-  --glow: rgba(244, 93, 38, 0.2);
+  --green-50: var(--cream);
+  --green-100: var(--cream);
+  --green-200: #c9bc9f;
+  --green-300: #6f7f63;
+  --green-400: var(--gold);
+  --green-500: var(--evergreen);
+  --green-600: var(--pine);
+  --glow: rgba(217, 167, 74, 0.2);
 
-  --gold: #f45d26;
-  --border: rgba(228, 228, 228, 0.16);
+  --border: rgba(217, 167, 74, 0.22);
 }
 
 @theme inline {
@@ -51,6 +58,12 @@
   --color-green-500: var(--green-500);
   --color-green-600: var(--green-600);
   --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-pine: var(--pine);
+  --color-evergreen: var(--evergreen);
+  --color-red: var(--red);
+  --color-red-deep: var(--red-deep);
+  --color-cream: var(--cream);
   --color-border: var(--border);
   --color-brand-eggplant: var(--brand-eggplant);
   --color-brand-rust: var(--brand-rust);
@@ -70,8 +83,8 @@ body {
 }
 
 ::selection {
-  background: #f45d26;
-  color: #0d0d0d;
+  background: var(--gold);
+  color: var(--pine);
 }
 
 button:not(:disabled) {
@@ -83,7 +96,7 @@ button:disabled {
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(228, 228, 228, 0.28) transparent;
+  scrollbar-color: rgba(217, 167, 74, 0.28) transparent;
 }
 ::-webkit-scrollbar {
   width: 4px;
@@ -93,11 +106,11 @@ button:disabled {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(228, 228, 228, 0.28);
+  background: rgba(217, 167, 74, 0.28);
   border-radius: 99px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(228, 228, 228, 0.45);
+  background: rgba(217, 167, 74, 0.45);
 }
 
 @layer utilities {
@@ -133,7 +146,7 @@ button:disabled {
   }
 
   .modal-glow {
-    box-shadow: 0 24px 64px -24px rgba(13, 13, 13, 0.75);
+    box-shadow: 0 24px 64px -24px rgba(10, 26, 14, 0.75);
   }
 
   .ring-soft {
@@ -143,7 +156,7 @@ button:disabled {
   .glow-beam {
     background: radial-gradient(
       70% 50% at 50% 0%,
-      rgba(244, 93, 38, 0.12) 0%,
+      rgba(196, 22, 28, 0.12) 0%,
       transparent 65%
     );
   }
@@ -153,8 +166,22 @@ button:disabled {
   }
 
   .bg-seigaiha {
-    background-image: url("data:image/svg+xml,%3Csvg width='60' height='30' viewBox='0 0 60 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 30 Q15 10 30 30 Q45 10 60 30' fill='none' stroke='%23e4e4e4' stroke-opacity='0.05' stroke-width='1'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='30' viewBox='0 0 60 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 30 Q15 10 30 30 Q45 10 60 30' fill='none' stroke='%23d9a74a' stroke-opacity='0.05' stroke-width='1'/%3E%3C/svg%3E");
     background-size: 60px 30px;
+  }
+
+  /* Logo recortado da arte: funde as bordas com o fundo verde */
+  .logo-fade {
+    -webkit-mask-image: radial-gradient(
+      ellipse 50% 50% at 50% 50%,
+      #000 72%,
+      transparent 100%
+    );
+    mask-image: radial-gradient(
+      ellipse 50% 50% at 50% 50%,
+      #000 72%,
+      transparent 100%
+    );
   }
 
   .ornament-line {
@@ -180,7 +207,7 @@ button:disabled {
     background: linear-gradient(
       90deg,
       transparent,
-      rgba(228, 228, 228, 0.85),
+      rgba(217, 167, 74, 0.85),
       transparent
     );
   }
@@ -190,7 +217,7 @@ button:disabled {
     background: linear-gradient(
       90deg,
       transparent,
-      rgba(13, 13, 13, 0.35),
+      rgba(10, 26, 14, 0.35),
       transparent
     );
   }
@@ -203,12 +230,12 @@ button:disabled {
   }
 
   .ornament-line--dark .ornament-diamond {
-    background: #f45d26;
-    box-shadow: 0 0 10px rgba(244, 93, 38, 0.35);
+    background: var(--gold);
+    box-shadow: 0 0 10px rgba(217, 167, 74, 0.45);
   }
 
   .ornament-line--light .ornament-diamond {
-    background: #0d0d0d;
+    background: var(--pine);
     opacity: 0.75;
   }
 }
@@ -243,20 +270,20 @@ button:disabled {
 @keyframes cta-pulse {
   0% {
     transform: scale(1);
-    box-shadow: 0 8px 24px -14px rgba(244, 93, 38, 0.45),
-      0 0 0 0 rgba(255, 186, 140, 0.55);
+    box-shadow: 0 8px 24px -14px rgba(196, 22, 28, 0.45),
+      0 0 0 0 rgba(240, 207, 140, 0.55);
   }
   50% {
     transform: scale(1.028);
   }
   70% {
-    box-shadow: 0 8px 24px -14px rgba(244, 93, 38, 0.45),
-      0 0 0 14px rgba(255, 186, 140, 0);
+    box-shadow: 0 8px 24px -14px rgba(196, 22, 28, 0.45),
+      0 0 0 14px rgba(240, 207, 140, 0);
   }
   100% {
     transform: scale(1);
-    box-shadow: 0 8px 24px -14px rgba(244, 93, 38, 0.45),
-      0 0 0 0 rgba(255, 186, 140, 0);
+    box-shadow: 0 8px 24px -14px rgba(196, 22, 28, 0.45),
+      0 0 0 0 rgba(240, 207, 140, 0);
   }
 }
 

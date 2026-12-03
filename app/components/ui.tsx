@@ -34,7 +34,7 @@ export function SectionTag({
   return (
     <span
       className={`inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.28em] lg:text-xs ${
-        tone === "light" ? "text-[#0D0D0D]" : "text-gold"
+        tone === "light" ? "text-red" : "text-gold"
       }`}
     >
       {children}
@@ -78,7 +78,7 @@ export function SectionHeading({
         className={`${
           tag ? "mt-6" : ""
         } text-balance font-helvetica text-[2rem] font-medium leading-[1.12] tracking-tight sm:text-[2.25rem] lg:text-[2.4rem] xl:text-[2.65rem] ${
-          isLight ? "text-[#0D0D0D]" : "text-foreground"
+          isLight ? "text-pine" : "text-foreground"
         }`}
       >
         {title}
@@ -86,7 +86,7 @@ export function SectionHeading({
       {subtitle ? (
         <p
           className={`mt-5 text-base font-normal leading-[1.75] sm:text-lg lg:mt-6 lg:text-[1.125rem] lg:leading-[1.75] ${
-            isLight ? "text-[#0D0D0D]/75" : "text-muted"
+            isLight ? "text-pine/75" : "text-muted"
           }`}
         >
           {subtitle}

@@ -17,8 +17,16 @@ export const WHATSAPP_GROUPS = [
     maxClicks: 188,
   },
   {
-    url: "https://chat.whatsapp.com/CWbL4fQRhdzFmIJGT1xGxc",
-    maxClicks: 442,
+    url: "https://chat.whatsapp.com/IvudTWrc6Uz09OBCZR1SGT",
+    maxClicks: 311,
+  },
+  {
+    url: "https://chat.whatsapp.com/LZ7rE2wFN6I4bNlrdkBBAl",
+    maxClicks: 305,
+  },
+  {
+    url: "https://chat.whatsapp.com/CLTEksuH5hx5X5lUd1DbWI",
+    maxClicks: 347,
   },
 ] as const satisfies ReadonlyArray<{ url: string; maxClicks: number }>;
 

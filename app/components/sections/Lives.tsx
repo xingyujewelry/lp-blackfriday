@@ -15,27 +15,27 @@ const lives: {
   icon: LucideIcon;
 }[] = [
   {
-    date: "03/12",
-    label: "Abertura oficial",
-    text: "Abertura oficial da Operação 2027 e apresentação da nova Coleção Áurea, com semijoias direto da nossa fábrica na China e 45% de desconto.",
+    date: "22/12",
+    label: "Live 1 — Abertura oficial",
+    text: "Abertura oficial do Natal de Semijoias e liberação da Coleção Nova Era com preço de fábrica + 48% de desconto para você montar seu estoque de 2027.",
     icon: Radio,
   },
   {
-    date: "06/12",
-    label: "Novas oportunidades para seu estoque",
-    text: "Conheça melhor as semijoias da Coleção Áurea, descubra combinações e oportunidades para ampliar a variedade do seu estoque com as condições especiais do evento.",
+    date: "23/12",
+    label: "Live 2 — Peças e oportunidades",
+    text: "Mais um encontro para ver de perto as peças da Coleção Nova Era, tirar dúvidas ao vivo e garantir os modelos que você quer ter para vender em 2027.",
     icon: Factory,
   },
   {
-    date: "08/12",
-    label: "Prepare seu estoque para 2027",
-    text: "Explore modelos e possibilidades para começar 2027 com um estoque mais variado, aproveitando as condições especiais da Coleção Áurea.",
+    date: "27/12",
+    label: "Live 3 — Mais peças para o seu estoque de 2027",
+    text: "Novos modelos e combinações para variar o seu mostruário e comprar com preço de fábrica e 48% de desconto na Coleção Nova Era.",
     icon: Gem,
   },
   {
-    date: "10/12",
-    label: "Live de fechamento",
-    text: "A última live da Operação 2027! Reveja as peças da Coleção Áurea, tire suas dúvidas e aproveite as condições especiais, com 45% de desconto e o cupom 2027, para organizar seu estoque antes do encerramento da campanha.",
+    date: "29/12",
+    label: "Live 4 — Live de fechamento",
+    text: "A última live do Natal de Semijoias! Veja as peças da Coleção Nova Era, tire suas dúvidas e use o cupom de 48% para fechar seu pedido. Quando essa live terminar, a condição acaba.",
     icon: Flag,
   },
 ];
@@ -43,20 +43,6 @@ const lives: {
 export function Lives() {
   return (
     <section className="relative overflow-hidden bg-white py-28 sm:py-32">
-      {/* background — desktop */}
-      <div
-        className="pointer-events-none absolute inset-0 hidden bg-cover bg-[center_right] bg-no-repeat opacity-[0.14] grayscale lg:block"
-        style={{ backgroundImage: "url('/CAP-DESK.png')" }}
-        aria-hidden
-      />
-      {/* background — mobile */}
-      <div
-        className="pointer-events-none absolute inset-0 bg-cover bg-center bg-no-repeat opacity-[0.12] grayscale lg:hidden"
-        style={{ backgroundImage: "url('/CAP-MOBI2.png')" }}
-        aria-hidden
-      />
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white/80 via-white/72 to-white/85" />
-      <div className="bg-grain pointer-events-none absolute inset-0 opacity-20" />
 
       <div className="relative mx-auto max-w-6xl px-6">
         <Reveal>
@@ -65,12 +51,12 @@ export function Lives() {
             tag="Agenda do evento"
             title={
               <>
-                Quatro lives para preparar
-                <br className="hidden sm:block" /> seu estoque para 2027 com a
+                Quatro lives para aproveitar
+                <br className="hidden sm:block" /> o Natal de Semijoias da
                 Xingyu
               </>
             }
-            subtitle="A Operação 2027 da Xingyu acontece em quatro lives no Instagram, sempre às 21h30, no horário de Brasília."
+            subtitle="O Natal de Semijoias da Xingyu acontece em quatro lives no Instagram, sempre às 21:30, no horário de Brasília."
           />
         </Reveal>
 
@@ -79,23 +65,23 @@ export function Lives() {
             {lives.map((live) => (
               <li
                 key={live.date}
-                className="flex flex-col items-center gap-4 border-t border-[#0D0D0D]/12 py-8 text-center first:border-t-0 sm:grid sm:grid-cols-[3.5rem_1fr] sm:items-start sm:gap-8 sm:py-10 sm:text-left lg:grid-cols-[4rem_1fr] lg:gap-9 lg:py-11"
+                className="flex flex-col items-center gap-4 border-t border-gold/35 py-8 text-center first:border-t-0 sm:grid sm:grid-cols-[3.5rem_1fr] sm:items-start sm:gap-8 sm:py-10 sm:text-left lg:grid-cols-[4rem_1fr] lg:gap-9 lg:py-11"
               >
                 <div className="flex items-center justify-center sm:pt-1">
                   <live.icon
-                    className="h-7 w-7 text-[#0D0D0D] sm:h-8 sm:w-8"
+                    className="h-7 w-7 text-red sm:h-8 sm:w-8"
                     strokeWidth={1.3}
                     aria-hidden
                   />
                 </div>
                 <div className="max-w-sm sm:max-w-none">
-                  <span className="block font-helvetica text-2xl font-medium tracking-tight text-[#0D0D0D] sm:text-3xl lg:text-[1.85rem]">
+                  <span className="block font-helvetica text-2xl font-medium tracking-tight text-red-deep sm:text-3xl lg:text-[1.85rem]">
                     {live.date}
                   </span>
-                  <h3 className="mt-2 font-helvetica text-lg font-medium tracking-tight text-[#0D0D0D] sm:text-xl lg:text-[1.25rem]">
+                  <h3 className="mt-2 font-helvetica text-lg font-medium tracking-tight text-pine sm:text-xl lg:text-[1.25rem]">
                     {live.label}
                   </h3>
-                  <p className="mt-3 text-base font-normal leading-relaxed text-[#0D0D0D]/75 sm:text-lg lg:text-[1.05rem] lg:leading-[1.7]">
+                  <p className="mt-3 text-base font-normal leading-relaxed text-pine/75 sm:text-lg lg:text-[1.05rem] lg:leading-[1.7]">
                     {live.text}
                   </p>
                 </div>
@@ -106,12 +92,17 @@ export function Lives() {
 
         <Reveal delay={160}>
           <div className="mx-auto mt-16 flex max-w-lg flex-col items-center gap-6 pt-4 text-center lg:gap-6">
-            <p className="text-base font-normal leading-relaxed text-[#0D0D0D]/75 lg:text-[1.05rem]">
-              Entre no grupo VIP para receber os avisos das quatro lives,
-              acompanhar a Coleção Áurea e não perder nenhuma etapa da Operação
-              2027.
+            <p className="text-base font-normal leading-relaxed text-pine/75 lg:text-[1.05rem]">
+              Entre no grupo VIP para receber o aviso das quatro lives, saber
+              quando a Coleção Nova Era for liberada e não perder o cupom de
+              48%.
             </p>
             <EventButton>Entrar no grupo VIP agora</EventButton>
+            <p className="text-sm font-normal leading-relaxed text-pine/60">
+              O desconto de 48% é válido para a Coleção Nova Era somente
+              durante as lives do evento, com o uso do cupom divulgado ao vivo,
+              conforme as condições do Natal de Semijoias.
+            </p>
           </div>
         </Reveal>
       </div>
