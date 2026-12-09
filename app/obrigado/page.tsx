@@ -61,12 +61,12 @@ export default function ObrigadoPage() {
     <main className="relative flex min-h-dvh flex-col items-center justify-center overflow-hidden bg-background px-6 text-center">
       <div
         className="pointer-events-none absolute inset-0 hidden bg-cover bg-top bg-no-repeat blur-[6px] lg:block"
-        style={{ backgroundImage: "url('/heroDesktop.webp')" }}
+        style={{ backgroundImage: "url('/eldorado-desktop.webp')" }}
         aria-hidden
       />
       <div
         className="pointer-events-none absolute inset-0 bg-cover bg-top bg-no-repeat blur-[6px] lg:hidden"
-        style={{ backgroundImage: "url('/heroMobile.webp')" }}
+        style={{ backgroundImage: "url('/eldorado-mobile.webp')" }}
         aria-hidden
       />
       <div className="pointer-events-none absolute inset-0 bg-pine/75 lg:bg-pine/70" />
@@ -75,9 +75,9 @@ export default function ObrigadoPage() {
 
       <div className="relative z-10 flex max-w-md flex-col items-center gap-6">
         <img
-          src="/logo-natal.webp"
-          alt="Natal de Semijoias Xingyu"
-          className="logo-fade h-36 w-auto sm:h-44"
+          src="/logo-eldorado.webp"
+          alt="Eldorado"
+          className="h-auto w-56 sm:w-72"
         />
 
         <div className="ornament-line ornament-line--dark" aria-hidden>

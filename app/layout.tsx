@@ -21,9 +21,9 @@ const body = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  title: "Natal de Semijoias Xingyu — Coleção Nova Era com 48% de desconto",
+  title: "Eldorado Xingyu — Coleção Triunfo com 45% de desconto",
   description:
-    "Compre semijoias direto da fábrica na China e monte seu estoque de 2027 com preço de fábrica + 48% de desconto na Coleção Nova Era.",
+    "No Eldorado, você terá acesso a novas semijoias direto da fábrica na China, com 45% de desconto na Coleção Triunfo. Use o cupom TRIUNFO45.",
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     shortcut: "/favicon.svg",

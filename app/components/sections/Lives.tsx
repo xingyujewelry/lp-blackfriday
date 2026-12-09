@@ -15,34 +15,34 @@ const lives: {
   icon: LucideIcon;
 }[] = [
   {
-    date: "22/12",
+    date: "07/01",
     label: "Live 1 — Abertura oficial",
-    text: "Abertura oficial do Natal de Semijoias e liberação da Coleção Nova Era com preço de fábrica + 48% de desconto para você montar seu estoque de 2027.",
+    text: "Abertura oficial do Eldorado e liberação da Coleção Triunfo com preços de fábrica e 45% de desconto para renovar seu estoque em 2027.",
     icon: Radio,
   },
   {
-    date: "23/12",
-    label: "Live 2 — Peças e oportunidades",
-    text: "Mais um encontro para ver de perto as peças da Coleção Nova Era, tirar dúvidas ao vivo e garantir os modelos que você quer ter para vender em 2027.",
+    date: "10/01",
+    label: "Live 2 — Vendas e oportunidades",
+    text: "Conheça peças versáteis da Coleção Triunfo, com potencial de giro e revenda, e descubra oportunidades para montar um estoque mais estratégico.",
     icon: Factory,
   },
   {
-    date: "27/12",
-    label: "Live 3 — Mais peças para o seu estoque de 2027",
-    text: "Novos modelos e combinações para variar o seu mostruário e comprar com preço de fábrica e 48% de desconto na Coleção Nova Era.",
+    date: "12/01",
+    label: "Live 3 — Mais peças para reforçar seu estoque",
+    text: "Explore diferentes modelos e combinações de semijoias para ampliar a variedade do seu estoque com as condições da Coleção Triunfo.",
     icon: Gem,
   },
   {
-    date: "29/12",
+    date: "14/01",
     label: "Live 4 — Live de fechamento",
-    text: "A última live do Natal de Semijoias! Veja as peças da Coleção Nova Era, tire suas dúvidas e use o cupom de 48% para fechar seu pedido. Quando essa live terminar, a condição acaba.",
+    text: "A última live do Eldorado! Confira as semijoias da Coleção Triunfo, tire suas dúvidas e aproveite os 45% de desconto com o cupom TRIUNFO45 para concluir seu pedido antes do encerramento do evento.",
     icon: Flag,
   },
 ];
 
 export function Lives() {
   return (
-    <section className="relative overflow-hidden bg-white py-28 sm:py-32">
+    <section className="relative overflow-hidden bg-cream py-28 sm:py-32">
 
       <div className="relative mx-auto max-w-6xl px-6">
         <Reveal>
@@ -51,12 +51,12 @@ export function Lives() {
             tag="Agenda do evento"
             title={
               <>
-                Quatro lives para aproveitar
-                <br className="hidden sm:block" /> o Natal de Semijoias da
-                Xingyu
+                Quatro lives para começar
+                <br className="hidden sm:block" /> 2027 com boas oportunidades
+                de negócio
               </>
             }
-            subtitle="O Natal de Semijoias da Xingyu acontece em quatro lives no Instagram, sempre às 21:30, no horário de Brasília."
+            subtitle="O Eldorado acontece em quatro lives especiais da Xingyu no Instagram, sempre às 21:30, no horário de Brasília."
           />
         </Reveal>
 
@@ -93,15 +93,15 @@ export function Lives() {
         <Reveal delay={160}>
           <div className="mx-auto mt-16 flex max-w-lg flex-col items-center gap-6 pt-4 text-center lg:gap-6">
             <p className="text-base font-normal leading-relaxed text-pine/75 lg:text-[1.05rem]">
-              Entre no grupo VIP para receber o aviso das quatro lives, saber
-              quando a Coleção Nova Era for liberada e não perder o cupom de
-              48%.
+              Entre no grupo VIP para receber os avisos das quatro lives,
+              acompanhar a liberação das peças e não perder a primeira
+              oportunidade de renovar seu estoque com a Xingyu em 2027.
             </p>
             <EventButton>Entrar no grupo VIP agora</EventButton>
             <p className="text-sm font-normal leading-relaxed text-pine/60">
-              O desconto de 48% é válido para a Coleção Nova Era somente
-              durante as lives do evento, com o uso do cupom divulgado ao vivo,
-              conforme as condições do Natal de Semijoias.
+              O desconto de 45% é válido para a Coleção Triunfo durante o
+              Eldorado, mediante o uso do cupom TRIUNFO45, conforme as
+              condições do evento.
             </p>
           </div>
         </Reveal>

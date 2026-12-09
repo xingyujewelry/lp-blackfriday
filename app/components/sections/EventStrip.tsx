@@ -12,7 +12,7 @@ export function EventStrip() {
         <span className="hidden h-px w-10 shrink-0 bg-gold/40 sm:block sm:h-5 sm:w-px" />
         <TrustItem
           icon={CalendarDays}
-          label="Lives: 22/12, 23/12, 27/12 e 29/12"
+          label="Lives: 07/01, 10/01, 12/01 e 14/01"
         />
         <span className="hidden h-px w-10 shrink-0 bg-gold/40 lg:block lg:h-5 lg:w-px" />
         <TrustItem icon={Clock} label="21:30 (Brasília)" />
