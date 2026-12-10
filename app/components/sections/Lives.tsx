@@ -42,7 +42,7 @@ const lives: {
 
 export function Lives() {
   return (
-    <section className="relative overflow-hidden bg-cream py-28 sm:py-32">
+    <section className="relative overflow-hidden bg-white py-28 sm:py-32">
 
       <div className="relative mx-auto max-w-6xl px-6">
         <Reveal>
