@@ -17,13 +17,13 @@ describe("resolveWhatsAppUrl", () => {
     expect(result.url).toBe(WHATSAPP_GROUPS[0].url);
   });
 
-  it("mantém o grupo 1 até o limite de 138", () => {
-    expect(resolveWhatsAppUrl(138).group).toBe(1);
-    expect(resolveWhatsAppUrl(138).url).toBe(WHATSAPP_GROUPS[0].url);
+  it("mantém o grupo 1 até o limite de 126", () => {
+    expect(resolveWhatsAppUrl(126).group).toBe(1);
+    expect(resolveWhatsAppUrl(126).url).toBe(WHATSAPP_GROUPS[0].url);
   });
 
-  it("troca para o grupo 2 no clique 139", () => {
-    const result = resolveWhatsAppUrl(139);
+  it("troca para o grupo 2 no clique 127", () => {
+    const result = resolveWhatsAppUrl(127);
     expect(result.group).toBe(2);
     expect(result.url).toBe(WHATSAPP_GROUPS[1].url);
   });
@@ -31,18 +31,14 @@ describe("resolveWhatsAppUrl", () => {
   it("respeita todos os limites de troca entre grupos", () => {
     const cases = [
       { click: 1, group: 1 },
-      { click: 138, group: 1 },
-      { click: 139, group: 2 },
-      { click: 315, group: 2 },
-      { click: 316, group: 3 },
-      { click: 503, group: 3 },
-      { click: 504, group: 4 },
-      { click: 814, group: 4 },
-      { click: 815, group: 5 },
-      { click: 1119, group: 5 },
-      { click: 1120, group: 6 },
-      { click: 1466, group: 6 },
-      { click: 5000, group: 6 },
+      { click: 126, group: 1 },
+      { click: 127, group: 2 },
+      { click: 314, group: 2 },
+      { click: 315, group: 3 },
+      { click: 486, group: 3 },
+      { click: 487, group: 4 },
+      { click: 778, group: 4 },
+      { click: 5000, group: 4 },
     ];
 
     for (const item of cases) {
@@ -62,15 +58,14 @@ describe("resolveWhatsAppUrl", () => {
 
   it("soma total dos limites bate com a configuração", () => {
     const total = WHATSAPP_GROUPS.reduce((sum, g) => sum + g.maxClicks, 0);
-    expect(total).toBe(138 + 177 + 188 + 311 + 305 + 347);
-    expect(bounds).toEqual([138, 315, 503, 814, 1119, 1466]);
+    expect(total).toBe(126 + 188 + 172 + 292);
+    expect(bounds).toEqual([126, 314, 486, 778]);
   });
 
   it("expõe untilClick correto fora do último grupo", () => {
-    expect(resolveWhatsAppUrl(10).untilClick).toBe(138);
-    expect(resolveWhatsAppUrl(200).untilClick).toBe(315);
-    expect(resolveWhatsAppUrl(600).untilClick).toBe(814);
-    expect(resolveWhatsAppUrl(1000).untilClick).toBe(1119);
-    expect(resolveWhatsAppUrl(1500).untilClick).toBeNull();
+    expect(resolveWhatsAppUrl(10).untilClick).toBe(126);
+    expect(resolveWhatsAppUrl(200).untilClick).toBe(314);
+    expect(resolveWhatsAppUrl(400).untilClick).toBe(486);
+    expect(resolveWhatsAppUrl(800).untilClick).toBeNull();
   });
 });

@@ -6,27 +6,19 @@
 export const WHATSAPP_GROUPS = [
   {
     url: "https://chat.whatsapp.com/HqiL10jphxZGZL2FoJeYKn",
-    maxClicks: 138,
+    maxClicks: 126,
   },
   {
     url: "https://chat.whatsapp.com/GgiaeKuxGMB5uSZakNWG2y",
-    maxClicks: 177,
-  },
-  {
-    url: "https://chat.whatsapp.com/HCUO7AfGW1x05XHk2fTi1Z",
     maxClicks: 188,
   },
   {
-    url: "https://chat.whatsapp.com/IvudTWrc6Uz09OBCZR1SGT",
-    maxClicks: 311,
+    url: "https://chat.whatsapp.com/HCUO7AfGW1x05XHk2fTi1Z",
+    maxClicks: 172,
   },
   {
-    url: "https://chat.whatsapp.com/LZ7rE2wFN6I4bNlrdkBBAl",
-    maxClicks: 305,
-  },
-  {
-    url: "https://chat.whatsapp.com/CLTEksuH5hx5X5lUd1DbWI",
-    maxClicks: 347,
+    url: "https://chat.whatsapp.com/CWbL4fQRhdzFmIJGT1xGxc",
+    maxClicks: 292,
   },
 ] as const satisfies ReadonlyArray<{ url: string; maxClicks: number }>;
 

@@ -45,27 +45,27 @@ describe("click-store", () => {
   });
 
   it("recupera o estado salvo do disco", async () => {
-    await resetClickStore(137, tempFile);
+    await resetClickStore(125, tempFile);
     const before = await getClickState(tempFile);
-    expect(before.count).toBe(137);
+    expect(before.count).toBe(125);
     expect(before.group).toBe(1);
 
     const next = await incrementClickAndGetWhatsApp(tempFile);
-    expect(next.count).toBe(138);
+    expect(next.count).toBe(126);
     expect(next.group).toBe(1);
 
     const switched = await incrementClickAndGetWhatsApp(tempFile);
-    expect(switched.count).toBe(139);
+    expect(switched.count).toBe(127);
     expect(switched.group).toBe(2);
     expect(switched.url).toBe(WHATSAPP_GROUPS[1].url);
   });
 
-  it("permanece no grupo 6 após 1466 cliques", async () => {
-    await resetClickStore(1466, tempFile);
+  it("permanece no grupo 4 após 778 cliques", async () => {
+    await resetClickStore(778, tempFile);
     const next = await incrementClickAndGetWhatsApp(tempFile);
-    expect(next.count).toBe(1467);
-    expect(next.group).toBe(6);
-    expect(next.url).toBe(WHATSAPP_GROUPS[5].url);
+    expect(next.count).toBe(779);
+    expect(next.group).toBe(4);
+    expect(next.url).toBe(WHATSAPP_GROUPS[3].url);
   });
 
   it("trata JSON inválido como contador zerado", async () => {
